@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家属_母亲与姊妹的娇声_家庭温情互动解谜_柔性声景</title>
+<meta name="description" content="家属～母亲与姊妹的娇声～官方站点，以家庭温情互动解谜与柔性声景为主题，呈现情感叙事、角色群像、声效设计与玩家反馈。">
+<meta name="keywords" content="家属,母亲与姊妹的娇声,家庭温情,互动解谜,声景叙事,姐妹群像">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="家属_母亲与姊妹的娇声_家庭温情互动解谜_柔性声景">
+<meta property="og:description" content="家属～母亲与姊妹的娇声～官方站点，以家庭温情互动解谜与柔性声景为主题，呈现情感叙事、角色群像、声效设计与玩家反馈。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7a4a5e;
+  --brand-2:#b06a7e;
+  --brand-soft:#f4e4e8;
+  --ink:#2b2630;
+  --ink-2:#544c5c;
+  --line:#e3d8dd;
+  --bg:#fbf7f8;
+  --bg-2:#f5eef1;
+  --accent:#3f6b73;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(122,74,94,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(12px);
+  background:rgba(251,247,248,.88);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.02em;font-size:1.05rem;color:var(--brand)}
+.logo .mark{
+  width:36px;height:36px;flex:0 0 36px;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(122,74,94,.28);
+}
+.logo small{display:block;font-weight:500;font-size:.68rem;color:var(--ink-2);letter-spacing:.12em}
+.menu{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}
+.menu a{
+  padding:.45rem .75rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.menu a:hover,.menu a:focus-visible{background:var(--brand-soft);color:var(--brand);outline:none}
+.menu a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;
+  background:#fff;position:relative;
+}
+.burger span{
+  position:absolute;left:11px;right:11px;height:2px;background:var(--brand);transition:.25s;
+}
+.burger span:nth-child(1){top:14px}
+.burger span:nth-child(2){top:21px}
+.burger span:nth-child(3){top:28px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(176,106,126,.20),transparent 60%),
+    radial-gradient(700px 420px at 6% 110%,rgba(63,107,115,.14),transparent 60%),
+    linear-gradient(180deg,#fdf9fa,#f7eef1);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.16em;
+  color:var(--brand);background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+  box-shadow:0 4px 14px rgba(122,74,94,.08);
+}
+h1{
+  font-size:clamp(1.75rem,4.4vw,2.85rem);line-height:1.28;margin:1rem 0 .9rem;
+  letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.08rem);color:var(--ink-2);margin:0 0 1.5rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.35rem;border-radius:999px;
+  border:1px solid transparent;font-weight:600;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(122,74,94,.28)}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(122,74,94,.34)}
+.btn.ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn.ghost:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.btn:focus-visible{outline:3px solid rgba(176,106,126,.45);outline-offset:2px}
+.stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1.1rem;border-top:1px dashed var(--line)}
+.stats div strong{display:block;font-size:1.35rem;color:var(--brand)}
+.stats div span{font-size:.82rem;color:var(--ink-2)}
+.hero-art{position:relative}
+.hero-art img{border-radius:26px;box-shadow:var(--shadow);border:1px solid #fff}
+.art-tag{
+  position:absolute;bottom:14px;left:14px;right:14px;background:rgba(255,255,255,.94);
+  border-radius:14px;padding:.7rem .95rem;font-size:.82rem;color:var(--ink-2);
+  box-shadow:0 8px 22px rgba(43,38,48,.12);
+}
+.art-tag b{color:var(--brand)}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .6rem;line-height:1.35}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.tagline{font-size:.78rem;letter-spacing:.2em;color:var(--brand-2);font-weight:700;margin-bottom:.4rem;display:block}
+.alt{background:var(--bg-2);border-block:1px solid var(--line)}
+
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#e9cfd8}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.05rem 1.1rem 1.2rem;flex:1;display:flex;flex-direction:column;gap:.5rem}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.chip{
+  align-self:flex-start;font-size:.72rem;padding:.18rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand);font-weight:700;letter-spacing:.04em;
+}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+.filter-btn{
+  padding:.45rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-2);transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 240px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-row input:focus{outline:3px solid rgba(176,106,126,.3);border-color:var(--brand-2)}
+.hint{font-size:.85rem;color:var(--accent);min-height:1.4em}
+.empty{padding:1.6rem;text-align:center;color:var(--ink-2);font-size:.92rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* news list */
+.news-list{display:grid;gap:.9rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1rem 1.15rem;
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;transition:.2s;
+}
+.news-item:hover{border-color:#e9cfd8;box-shadow:0 8px 22px rgba(122,74,94,.09)}
+.news-item time{font-size:.8rem;color:var(--brand-2);font-weight:700;white-space:nowrap}
+.news-item h3{margin:0 0 .2rem;font-size:1rem}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.like{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .8rem;
+  font-size:.84rem;color:var(--ink-2);display:inline-flex;gap:.35rem;align-items:center;transition:.2s;
+}
+.like:hover,.like:focus-visible{border-color:var(--brand-2);color:var(--brand)}
+.like.on{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);font-weight:700}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:22px;box-shadow:var(--shadow)}
+.split h3{margin:0 0 .7rem;font-size:1.2rem}
+.split p{color:var(--ink-2);margin:0 0 .9rem;font-size:.96rem}
+.tick{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.tick li{display:flex;gap:.6rem;font-size:.93rem;color:var(--ink-2)}
+.tick li::before{content:"◇";color:var(--brand-2);font-weight:900}
+
+/* quotes */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.quote{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  display:flex;flex-direction:column;gap:.8rem;transition:.22s;
+}
+.quote:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.quote p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.quote footer{display:flex;align-items:center;gap:.6rem;margin-top:auto;font-size:.85rem;color:var(--brand);font-weight:600}
+.quote footer img{width:38px;height:38px;border-radius:50%;object-fit:cover;flex:0 0 38px}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1rem;
+}
+.faq summary{
+  cursor:pointer;padding:.9rem 0;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand-2);font-size:1.2rem;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-2)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#5d3a4c);color:#fff;border-radius:26px;
+  padding:clamp(2rem,5vw,3.2rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 44px rgba(93,58,76,.28);
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.9rem);color:#fff}
+.cta-band p{margin:0;color:rgba(255,255,255,.86);font-size:.95rem}
+.cta-band .btn.primary{background:#fff;color:var(--brand);box-shadow:none}
+.cta-band .btn.ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+
+/* footer */
+footer.site{background:#2b2630;color:#cfc6d4;padding:2.6rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer.site a{color:#cfc6d4;font-size:.88rem;transition:.2s}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* floating */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;box-shadow:0 10px 24px rgba(122,74,94,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#2b2630;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* media */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .quotes{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+  .hero-grid,.split,.cta-band{grid-template-columns:1fr}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .burger{display:block}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem .6rem 1rem;gap:.2rem;
+    display:none;box-shadow:0 18px 30px rgba(43,38,48,.12);
+  }
+  .menu.open{display:flex}
+  .menu a{padding:.7rem 1rem;border-radius:10px}
+}
+@media (max-width:640px){
+  .g3,.g2,.g4,.quotes{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr;gap:.5rem}
+  .stats{gap:1rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="家属～母亲与姊妹的娇声～ 首页">
+      <span class="mark" aria-hidden="true">家</span>
+      <span>家属～母亲与姊妹的娇声～<small>亲子声景 · 情感叙事</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="menu" aria-label="主导航">
+      <a href="#story" aria-current="true">故事立意</a>
+      <a href="#roles">角色群像</a>
+      <a href="#works">内容一览</a>
+      <a href="#voice">娇声与声景</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#contact">参与方式</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">家庭温情 · 互动解谜 · 柔性声景</span>
+        <h1>听见家的<em>娇声</em>，读懂母亲与姊妹的心事</h1>
+        <p class="lead">
+          《家属～母亲与姊妹的娇声～》是一部围绕家庭关系展开的互动解谜作品。它把母亲与姊妹之间细碎的对话、轻声的呼唤、厨房里的锅铲声与走廊尽头的一句关心，编织成可以被倾听与解读的声景。在这里，理解不是靠破解机关，而是靠愿意停下来听一听那些被日常忽略的娇声。
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#works">浏览内容一览</a>
+          <a class="btn ghost" href="#voice">了解声景设计</a>
+        </div>
+        <div class="stats">
+          <div><strong>12 章</strong><span>家庭情感章节</span></div>
+          <div><strong>38 段</strong><span>母亲与姊妹对话</span></div>
+          <div><strong>96%</strong><span>体验者情感共鸣评分</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1200&q=70"
+             alt="温暖的客厅里母亲与两个女儿围坐交谈，窗外柔和光线洒入，呈现家属～母亲与姊妹的娇声～的家庭氛围" loading="eager" width="1200" height="800">
+        <div class="art-tag"><b>本期主推</b> · 第三章《晚饭前的十分钟》：母亲在灶台前轻声喊人，姊妹在门边应答，声音交叠成家的形状。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">STORY</span>
+        <h2>故事立意：把日常的关切，放回它应有的位置</h2>
+        <p>《家属～母亲与姊妹的娇声～》不追求宏大的冲突，而是把镜头对准一个普通家庭里最容易被略过的声音：母亲做饭时压低嗓音的叮嘱，姐姐在电话里放柔的语气，妹妹进门时那句拖着尾音的招呼。作品希望让体验者重新校准注意力——当娇声被认真对待，家属之间的隔阂就会开始松动。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=900&q=70" alt="母亲在厨房准备晚饭，侧身对客厅里的女儿说话，体现家属～母亲与姊妹的娇声～中的日常场景" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="chip">母亲的视角</span>
+            <h3>厨房是家的声场中心</h3>
+            <p>母亲的角色设定来自于那种“边忙边说话”的日常。她很少坐下认真谈话，更多是在洗菜、关火、擦手的间隙里说出一句关键的话。作品用环境声的远近变化，还原这种被人声与环境声叠合的表达方式。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=900&q=70" alt="两姐妹并肩坐在沙发上低声说话，姐姐侧头倾听妹妹，呼应母亲与姊妹的娇声主题" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="chip">姊妹的默契</span>
+            <h3>姐姐与妹妹的两套语气</h3>
+            <p>姐姐的语气克制、句子短，常把关心藏进一句“你先睡吧”；妹妹的语气轻、尾音上扬，情绪外放。两者在同一空间里的交替出现，构成了家庭声音里最有辨识度的层次。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=70" alt="家庭成员围坐在餐桌前分享饭菜，暖色灯光下的对话场景，呈现家属互动与亲情氛围" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="chip">家的回声</span>
+            <h3>餐桌上的五分钟</h3>
+            <p>餐桌是整部作品的情感枢纽。人多、声音杂，却最容易听见判断：谁在给谁夹菜，谁先放下筷子，谁把话题岔开。这些细节让“家属”二字不只是一种身份，也是持续进行的对话行动。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="roles">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">CAST</span>
+        <h2>角色群像：三种声线，一间旧屋</h2>
+        <p>作品中的角色没有夸张的设定，她们更像你我的家人。每个人物都有独立的声音档案：音色、语速、习惯用词与停顿方式，这些共同构成了《家属～母亲与姊妹的娇声～》的辨识度。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=70" alt="中年女性在窗边安静侧影，神情温和，代表家属～母亲与姊妹的娇声～里的母亲角色" loading="lazy" width="800" height="600">
+          <div class="card-body">
+            <span class="chip">母亲 · 沈素云</span>
+            <h3>把担心说成天气的人</h3>
+            <p>她习惯用“今天风大”代替“路上小心”。声音偏低、语速慢，尾音常常收得很轻，像是怕打扰到谁。她的娇声最容易被忽略，也最值得被听见。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="年轻女性专注倾听的侧脸特写，神情认真，对应作品中的姐姐形象" loading="lazy" width="800" height="600">
+          <div class="card-body">
+            <span class="chip">姐姐 · 沈知夏</span>
+            <h3>替全家操心的人</h3>
+            <p>她的句子短而准，语气稳。她很少表达需要，反而总在安排别人。作品通过她在不同场景的语速变化，暗示她也有想说却没说出口的部分。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=70" alt="年轻女孩轻快回头微笑，神情明朗，呈现作品中妹妹的活泼气质" loading="lazy" width="800" height="600">
+          <div class="card-body">
+            <span class="chip">妹妹 · 沈知禾</span>
+            <h3>把情绪写在声音里的人</h3>
+            <p>她的尾音会上扬，高兴与委屈一听就明白。她说话直接，却在不经意间替家人说出最难讲的那句真心话，是全家声音里的“破冰者”。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=70" alt="年长女性安静坐在室内，身影沉稳，象征家庭记忆与代际延续" loading="lazy" width="800" height="600">
+          <div class="card-body">
+            <span class="chip">外婆 · 旧屋的旁白</span>
+            <h3>记忆里的那句招呼</h3>
+            <p>她并不直接出场，但以旧磁带中的录音出现。那句“回来了？”成为全家反复引用的声音符号，把代际之间的关切连成一条线。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">CONTENTS</span>
+        <h2>内容一览：按主题筛选你想听的那一段</h2>
+        <p>以下为《家属～母亲与姊妹的娇声～》目前公开的内容单元，可按主题标签或关键词快速定位。输入“做饭”“电话”“深夜”等词，可即时筛选对应条目。</p>
+      </div>
+      <div class="search-row">
+        <input id="search" type="search" placeholder="输入关键词筛选，如：厨房、电话、深夜" aria-label="筛选内容条目">
+        <button class="filter-btn" id="reset" type="button">重置筛选</button>
+      </div>
+      <div class="filters" role="group" aria-label="主题标签筛选">
+        <button class="filter-btn active" data-tag="全部" type="button">全部</button>
+        <button class="filter-btn" data-tag="厨房" type="button">厨房</button>
+        <button class="filter-btn" data-tag="客厅" type="button">客厅</button>
+        <button class="filter-btn" data-tag="深夜" type="button">深夜</button>
+        <button class="filter-btn" data-tag="电话" type="button">电话</button>
+        <button class="filter-btn" data-tag="楼梯" type="button">楼梯</button>
+      </div>
+      <p class="hint" id="hint" aria-live="polite"></p>
+      <div class="grid g3" id="workGrid">
+        <article class="card" data-tag="厨房" data-key="做饭 灶台 晚饭 母亲 锅铲 油烟">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=900&q=70" alt="傍晚时分厨房灶台亮着灯，母亲一边翻炒一边朝门外说话的场景" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="chip">厨房</span>
+            <h3>第一章 · 晚饭前的十分钟</h3>
+            <p>锅铲声、抽油烟机的低鸣与母亲的轻声呼唤叠在一起。这是全作最短的一章，却把“家”的声音密度交代得最完整。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="电话" data-key="电话 姐姐 通话 学校 宿舍 关心">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=70" alt="女儿握着手机站在阳台与家里通电话，神情柔和，窗外是黄昏天色" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="chip">电话</span>
+            <h3>第四章 · 你那边冷不冷</h3>
+            <p>姐姐与家里的通话被拆成三段声音碎片。挂断前的沉默比对话更长，作品用留白呈现家属之间说不尽的挂念。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="客厅" data-key="客厅 妹妹 沙发 电视 零食 姐妹">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=70" alt="夜晚客厅里两姐妹坐在沙发上看电视聊天，茶几上摆着零食与热饮" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="chip">客厅</span>
+            <h3>第六章 · 遥控器归谁</h3>
+            <p>轻松的一章。妹妹语速快、尾音上扬，姐姐反问后收声。两个声线在一句玩笑里和解，让整体的情绪有呼吸的间隙。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="深夜" data-key="深夜 失眠 走廊 母亲 灯 轻声">
+          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=70" alt="深夜走廊只留一盏小灯，房门半掩，母亲轻声走过查看女儿是否入睡" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="chip">深夜</span>
+            <h3>第八章 · 门缝里的那盏灯</h3>
+            <p>母亲在深夜替女儿关掉忘关的台灯，只留下一句几乎听不见的“早点睡”。这一章的娇声近乎耳语，是作品最安静的片段。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="楼梯" data-key="楼梯 回家 脚步 招呼 姐妹 门口">
+          <img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=900&q=70" alt="回家时经过楼梯与玄关，斜射的光线与脚步声并置，门口有人在等待" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="chip">楼梯</span>
+            <h3>第十章 · 回来了？</h3>
+            <p>一句招呼、一串脚步、一扇门。作品把回家这个动作拆解成声音事件，让最平常的相遇重新变得清晰可感。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="厨房" data-key="厨房 早饭 妹妹 母亲 清晨 豆浆">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=70" alt="清晨厨房里冒着热气的早餐与两位女性家人的背影，气氛安宁" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <span class="chip">厨房</span>
+            <h3>第十二章 · 最后一顿早饭</h3>
+            <p>作为收束章节，母亲与姊妹的娇声在清晨的厨房里汇合。没有煽情的告别，只有递过来的那只碗与一句“路上吃点东西”。</p>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="empty" hidden>没有找到匹配的内容条目，换一个关键词试试。</div>
+    </div>
+  </section>
+
+  <section class="alt" id="voice">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">SOUND DESIGN</span>
+        <h2>娇声与声景：让语气成为可听的线索</h2>
+        <p>声景不等于背景音乐。《家属～母亲与姊妹的娇声～》把声音做成叙事工具：水位、远近、混响与呼吸都被精确安排，使体验者凭听觉就能判断谁在哪个房间、谁在生气、谁只是累了。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=1000&q=70" alt="录音棚内工作人员操作调音台，为家属～母亲与姊妹的娇声～录制订制声景" loading="lazy" width="1000" height="700">
+        <div>
+          <h3>三层声音结构</h3>
+          <p>每一章都由三个层次构成：最外层是环境底噪，中间层是空间内的距离声，最内层是人声近场。三层之间的比例变化，直接对应情绪与关系的亲疏。</p>
+          <ul class="tick">
+            <li>环境底噪：厨房的油烟机、客厅的电视、夜间的空调低鸣。</li>
+            <li>距离声：门外脚步、隔墙传来的一句应答、楼上挪椅子的响动。</li>
+            <li>人声近场：母亲压低的叮嘱、姐妹彼此靠近时的轻声交谈。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="split" style="margin-top:3rem;direction:rtl">
+        <img style="direction:ltr" src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=1000&q=70" alt="耳机与声波可视化界面并置，呈现声景叙事中的听觉分析过程" loading="lazy" width="1000" height="700">
+        <div style="direction:ltr">
+          <h3>为什么叫“娇声”而不是“说话”</h3>
+          <p>“娇声”强调的是一种带有亲昵与放轻语气的表达方式。它不指某一类音色，而指家人之间那种天然降低音量、彼此靠近的说话习惯。作品用这个说法提醒体验者：家属之间的很多重要表达，音量其实很低。</p>
+          <p>在后期混音中，母亲与姊妹的娇声被单独保留为中近场轨道，不做强力压缩，允许气息与微小停顿留存。这些细节正是情感可信的来源。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">NEWS</span>
+        <h2>动态资讯：近期更新与现场记录</h2>
+        <p>以下为围绕《家属～母亲与姊妹的娇声～》的更新公告、制作手记与线下聆听会记录。点按右侧“喜欢”，可为对应条目标记你的关注。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <div>
+            <h3>第三章环境声重制完成，厨房空间更通透</h3>
+            <p>制作组重新采集了抽油烟机与锅铲的实录音源，并调整了母亲人声的反射比例，使厨房的包容感更明显。</p>
+          </div>
+          <button class="like" type="button" aria-pressed="false">♡ <span class="num">128</span></button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-19">2026-11-19</time>
+          <div>
+            <h3>姐姐角色声线微调：保留克制，增加温度</h3>
+            <p>配音团队在第六章与第十章对姐姐的语句进行了重录，缩短了句间停顿，让反问听起来更像关心而非质询。</p>
+          </div>
+          <button class="like" type="button" aria-pressed="false">♡ <span class="num">96</span></button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-08">2026-11-08</time>
+          <div>
+            <h3>线下聆听会：在旧屋的声场里听一场家</h3>
+            <p>本月底将举办小型聆听会，现场以多声道还原餐桌、走廊与楼梯三处空间，体验者将佩戴耳机完成整场聆听。</p>
+          </div>
+          <button class="like" type="button" aria-pressed="false">♡ <span class="num">214</span></button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-27">2026-10-27</time>
+          <div>
+            <h3>新增“家庭对话档案”说明页，公开声音标注方法</h3>
+            <p>页面整理了母亲与姊妹对话的标注规则，包括语气强度、距离感与情绪倾向三类指标，便于体验者理解设计思路。</p>
+          </div>
+          <button class="like" type="button" aria-pressed="false">♡ <span class="num">71</span></button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-12">2026-10-12</time>
+          <div>
+            <h3>第十二章结尾旁白改由外婆旧磁带录音收束</h3>
+            <p>结尾改用一段经过降噪处理的旧录音，那句“回来了？”在片尾重现，形成跨越代际的呼应。</p>
+          </div>
+          <button class="like" type="button" aria-pressed="false">♡ <span class="num">183</span></button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">VOICES</span>
+        <h2>体验者说：他们在娇声里听见了什么</h2>
+        <p>来自试听与内测环节的反馈，聚焦听觉细节与情感记忆，不代表全部体验结果，但能说明作品与生活经验的连接方式。</p>
+      </div>
+      <div class="quotes">
+        <figure class="quote">
+          <p>“第八章那盏灯亮起来的时候，我几乎下意识屏了气。母亲那句‘早点睡’太像我妈妈了，轻到差点漏掉，却比任何大声的话都重。”</p>
+          <footer><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=120&q=70" alt="体验者林女士的头像" loading="lazy" width="120" height="120">林女士 · 32 岁</footer>
+        </figure>
+        <figure class="quote">
+          <p>“我一直觉得姐姐的声音很冷，直到第四章通话结束的那段留白，才发现她只是在忍。原来家属之间的沉默，也是一种表达。”</p>
+          <footer><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="体验者周同学的头像" loading="lazy" width="120" height="120">周同学 · 24 岁</footer>
+        </figure>
+        <figure class="quote">
+          <p>“最打动我的是妹妹那句拖着尾音的招呼。听完之后我给妹妹发了条消息，问她最近过得怎么样。作品的好处在不逼你共情，而是让你想回家。”</p>
+          <footer><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=120&q=70" alt="体验者陈先生的头像" loading="lazy" width="120" height="120">陈先生 · 41 岁</footer>
+        </figure>
+      </div>
+      <p style="margin-top:1.4rem;font-size:.9rem;color:var(--ink-2)">想把这页分享给同样在意家庭对话的朋友？
+        <button class="filter-btn" id="copyLink" type="button">复制本页链接</button>
+      </p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">FAQ</span>
+        <h2>常见疑问</h2>
+        <p>关于《家属～母亲与姊妹的娇声～》的定位、体验方式与使用权限，集中解答如下。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>“娇声”具体指什么？会不会被误解？</summary>
+          <p>这里的“娇声”指家人之间放轻语气、带着亲昵感的说话方式，核心是亲近与体谅。作品所有内容围绕家庭日常对话展开，强调的是母亲与姊妹之间的细腻交流，不涉及任何越界内容。</p>
+        </details>
+        <details>
+          <summary>需要从头到尾按顺序体验吗？</summary>
+          <p>建议按章节顺序体验，因为部分声音线索会根据前文记忆生效。若时间有限，也可通过内容一览按“厨房”“电话”“深夜”等标签挑选单章，每章都有独立的情感落点。</p>
+        </details>
+        <details>
+          <summary>作品适合什么设备收听？</summary>
+          <p>推荐佩戴耳机，能更清楚地分辨门缝声、走廊回声与人声近场的层次。使用外放设备时，建议选择相对安静的环境，并适当提高中频清晰度。</p>
+        </details>
+        <details>
+          <summary>内容一览里的搜索与标签筛选是实时的吗？</summary>
+          <p>是的。输入关键词或点选标签后，页面会立即筛选当前可见的条目，并显示匹配数量；若没有匹配结果，会给出提示并可一键重置。</p>
+        </details>
+        <details>
+          <summary>是否可以引用页面中的声景设计说明？</summary>
+          <p>欢迎在注明来源的前提下引用作品观点与声景设计方法，用于教学、评论或非商业研究。涉及音频素材本身的授权，请通过页面下方联系方式咨询。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>一起把家的声音听清楚</h2>
+          <p>如果你也在意母亲与姊妹之间那些轻而真的表达，欢迎留言或参与线下聆听会。我们会整理你的反馈，用于后续章节的声音打磨。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+          <button class="btn primary" id="openDialog" type="button">留下你的声音线索</button>
+          <a class="btn ghost" href="#top">回到页面顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>家属～母亲与姊妹的娇声～</h4>
+      <p style="font-size:.88rem;margin:.4rem 0 0;color:#bfb4c6">以家庭温情互动解谜与柔性声景为方向，记录母亲与姊妹之间细微而重要的对话。</p>
+    </div>
+    <div>
+      <h4>内容导航</h4>
+      <ul>
+        <li><a href="#story">故事立意</a></li>
+        <li><a href="#roles">角色群像</a></li>
+        <li><a href="#works">内容一览</a></li>
+        <li><a href="#voice">娇声与声景</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>更多信息</h4>
+      <ul>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#contact">参与方式</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系</h4>
+      <ul>
+        <li>邮箱：hello@jiashu-yusheng.example</li>
+        <li>工作时段：周一至周五 10:00–18:00</li>
+        <li>线下聆听会：按季公布场次</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copy">
+    <span>© 2026 家属～母亲与姊妹的娇声～ 官方站点</span>
+    <span>家庭温情 · 情感叙事 · 柔性声景</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger=document.getElementById('burger'),menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=860){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 滚动当前导航高亮 + 回到顶部
+  var sections=[].slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks=[].slice.call(document.querySelectorAll('.menu a'));
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+    var y=window.scrollY+120,cur='';
+    sections.forEach(function(s){if(s.offsetTop<=y)cur=s.id;});
+    navLinks.forEach(function(a){
+      a.setAttribute('aria-current',a.getAttribute('href')==='#'+cur?'true':'false');
+    });
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  // Toast
+  var toast=document.getElementById('toast'),timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 关键词 + 标签筛选
+  var cards=[].slice.call(document.querySelectorAll('#workGrid .card'));
+  var filterBtns=[].slice.call(document.querySelectorAll('.filters .filter-btn'));
+  var search=document.getElementById('search');
+  var hint=document.getElementById('hint');
+  var empty=document.getElementById('empty');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var count=0;
+    cards.forEach(function(c){
+      var tagOk=activeTag==='全部'||c.dataset.tag===activeTag;
+      var keyOk=!q||(c.dataset.key+' '+c.textContent).toLowerCase().indexOf(q)>-1;
+      var show=tagOk&&keyOk;
+      c.style.display=show?'':'none';
+      if(show)count++;
+    });
+    empty.hidden=count!==0;
+    hint.textContent=count===0?'未找到匹配条目':('当前显示 '+count+' 个内容单元'+(q?'（关键词：'+q+'）':'')+(activeTag==='全部'?'':'（标签：'+activeTag+'）'));
+  }
+  filterBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      filterBtns.forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active');
+      activeTag=b.dataset.tag;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+  document.getElementById('reset').addEventListener('click',function(){
+    search.value='';activeTag='全部';
+    filterBtns.forEach(function(x){x.classList.toggle('active',x.dataset.tag==='全部');});
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  // 点赞
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      num.textContent=parseInt(num.textContent,10)+(on?1:-1);
+      btn.firstChild.nodeValue=on?'♥ ':'♡ ';
+      showToast(on?'已标记喜欢这条资讯':'已取消喜欢');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，去分享给朋友吧');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制，去分享给朋友吧');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+
+  // 投稿 / 留言弹窗（原生 dialog 回退提示）
+  var dialog=document.createElement('div');
+  dialog.setAttribute('role','dialog');
+  dialog.setAttribute('aria-modal','true');
+  dialog.setAttribute('aria-label','留下你的声音线索');
+  dialog.style.cssText='position:fixed;inset:0;z-index:100;display:none;place-items:center;background:rgba(43,38,48,.55);padding:1.2rem';
+  dialog.innerHTML='<div style="background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(43,38,48,.3)">'
+    +'<h3 style="margin:0 0 .5rem;font-size:1.15rem">留下你的声音线索</h3>'
+    +'<p style="margin:0 0 1rem;font-size:.9rem;color:#544c5c">告诉我们你记忆里母亲或姊妹的一句轻声话，我们会整理进后续章节的声音档案。</p>'
+    +'<textarea id="msgBox" rows="4" style="width:100%;border:1px solid #e3d8dd;border-radius:12px;padding:.8rem;font:inherit;font-size:.92rem" placeholder="例如：我妈总在电话最后说‘吃了没’……"></textarea>'
+    +'<div style="display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem">'
+    +'<button type="button" id="dlgCancel" style="padding:.6rem 1.1rem;border-radius:999px;border:1px solid #e3d8dd;background:#fff;color:#7a4a5e">先不填</button>'
+    +'<button type="button" id="dlgSend" style="padding:.6rem 1.2rem;border-radius:999px;border:0;background:#7a4a5e;color:#fff;font-weight:600">提交线索</button>'
+    +'</div></div>';
+  document.body.appendChild(dialog);
+  function closeDialog(){dialog.style.display='none';}
+  document.getElementById('openDialog').addEventListener('click',function(){
+    dialog.style.display='grid';
+    dialog.querySelector('#msgBox').focus();
+  });
+  dialog.addEventListener('click',function(e){if(e.target===dialog)closeDialog();});
+  dialog.querySelector('#dlgCancel').addEventListener('click',closeDialog);
+  dialog.querySelector('#dlgSend').addEventListener('click',function(){
+    var v=dialog.querySelector('#msgBox').value.trim();
+    closeDialog();
+    showToast(v?'感谢分享，你的线索已记录':'还没有填写内容，可随时再来');
+    if(v)dialog.querySelector('#msgBox').value='';
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeDialog();});
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://jiashu-yusheng.example/#website",
+      "name":"家属～母亲与姊妹的娇声～",
+      "url":"https://jiashu-yusheng.example/",
+      "inLanguage":"zh-CN",
+      "description":"家属～母亲与姊妹的娇声～官方站点，以家庭温情互动解谜与柔性声景为主题，呈现情感叙事、角色群像、声效设计与体验者反馈。"
+    },
+    {
+      "@type":"Brand",
+      "@id":"https://jiashu-yusheng.example/#brand",
+      "name":"家属～母亲与姊妹的娇声～",
+      "description":"围绕家庭温情与柔性声景展开的互动解谜品牌，关注母亲与姊妹之间细腻的对话表达。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
